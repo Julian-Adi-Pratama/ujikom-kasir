@@ -35,5 +35,16 @@ class UserSeeder extends Seeder
                 'updated_at' => now()
             ]
         );
+
+         DB::table('users')->updateOrInsert(
+            ['email' => 'kijul@gmail.com'],
+            [
+                'name' => 'Juli',
+                'password' => Hash::make('kijul123'),
+                'role' => 'admin',
+                'created_at' => now(),
+                'updated_at' => now()
+            ]
+        );
     }
 }

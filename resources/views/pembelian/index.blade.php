@@ -37,7 +37,7 @@
                                 <i class="mdi mdi-file-excel-box-outline"></i>
                                 Export to Excel
                             </a></li>
-                            <li><a class="dropdown-item" href="{{ route('formatpdf', ['id' => 'all']) }}">Export to PDF</a></li>
+                            {{-- <li><a class="dropdown-item" href="{{ route('formatpdf', ['id' => 'all']) }}">Export to PDF</a></li> --}}
                         </ul>
                     </div>
 

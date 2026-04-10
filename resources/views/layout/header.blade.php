@@ -7,10 +7,22 @@
                     <!-- Logo -->
                     <!-- ============================================================== -->
                     <a class="navbar-brand" href="{{ route('dashboard') }}">
+                        <!-- Logo icon -->
+                        <b class="logo-icon">
+                            <!--You can put here icon as well // <i class="wi wi-sunset"></i> //-->
+                            <!-- Dark Logo icon -->
+                            <img src="{{ asset('assets/images/profile.jpg') }}" alt="homepage" class="dark-logo" />
+                            <!-- Light Logo icon -->
+                            <img src="{{ asset('assets/images/profile.jpg') }}" alt="homepage" class="light-logo" />
+                        </b>
+                        <!--End Logo icon -->
+                        <!-- Logo text -->
                         <span class="logo-text">
                             <!-- dark Logo text -->
-                            <img src="{{ asset('assets/images/logo-text.png') }}" alt="homepage" class="dark-logo" />
+                            <img src="{{ asset('assets/images/profile.jpg') }}" alt="homepage" class="dark-logo" />
                             <!-- Light Logo text -->
+                            <img src="{{ asset('assets/images/profile.jpg') }}" class="light-logo" alt="homepage" />
+                        </span>
                     </a>
                     <!-- ============================================================== -->
                     <!-- End Logo -->
@@ -47,9 +59,12 @@
                         <!-- ============================================================== -->
                         <li class="nav-item dropdown">
                             <a class="nav-link dropdown-toggle text-muted waves-effect waves-dark pro-pic" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                <img src="{{ asset('assets/images/profile.jpg') }}" alt="user" class="rounded-circle" width="31">
+                            </a>
                             <ul class="dropdown-menu dropdown-menu-end user-dd animated" aria-labelledby="navbarDropdown">
                                 <li class="px-3 py-2">
                                     <div class="d-flex align-items-center">
+                                        <img src="{{ asset('assets/images/profile.jpg') }}" alt="user" class="rounded-circle me-3" width="40">
                                         <div>
                                             <h6 class="mb-0">{{ Auth::user()->name }}</h6>
                                             <small class="text-muted">{{ Auth::user()->role }}</small>
